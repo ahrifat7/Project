@@ -21,7 +21,7 @@ const PROJECTS = [
     description:
       "A Full-Stack E-Commerce Website using React, Node.js, MongoDB and JWT",
     technologies: ["React", "Node.js", "JWT", "MongoDB"],
-    image: "assets/ByteMart.png", // e.g. "assets/project1.jpg"
+    image: "assets/ByteMart.jpg", // e.g. "assets/project1.jpg"
     demoUrl: "https://bytemartz.vercel.app/",
     sourceUrl: "https://github.com/ahrifat7/ByteMart-E-commerce",
   },
@@ -30,7 +30,7 @@ const PROJECTS = [
     description:
       "Real-time weather dashboard using a public API with animated backgrounds and 5-day forecasts.",
     technologies: ["React", "Tailwind CSS", "OpenWeather API"],
-    image: "assets/WeatherPulse.png",
+    image: "assets/WeatherPulse.jpg",
     demoUrl: "https://weather-pulses.vercel.app/",
     sourceUrl: "https://github.com/ahrifat7/Weather-Web-App",
   },
@@ -39,7 +39,7 @@ const PROJECTS = [
     description:
       "My own 3D Animated Portfolio using React, TypeScript, GSAP, ThreeJS, WebGL, HTML, Css, JavaScript",
     technologies: ["TypeScript", "GSAP", "WebGL", "ThreeJS"],
-    image: "assets/Portfolio.png",
+    image: "assets/Portfolio.jpg",
     demoUrl: "https://abdul-halim-rifat.vercel.app/",
     sourceUrl: "https://github.com/ahrifat7/portfolio",
   },
@@ -79,7 +79,7 @@ const REPOSITORIES = [
 // ──────────────────────────────────────────────────────────────
 const CONTACT = {
   // ---- EDIT PHOTO PATH HERE ----
-  photo: "assets/profile.png",
+  photo: "assets/profile.jpg",
   bio: "I'm a passionate developer who loves building clean, efficient, and user-friendly applications. I enjoy exploring new technologies and turning ideas into working software.",
   portfolioUrl: "https://abdul-halim-rifat.vercel.app/",
   linkedinUrl: "https://www.linkedin.com/in/abdul-halim-bd/",
